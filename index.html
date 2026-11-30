@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de-DE"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#03143f"><meta name="description" content="Wählen Sie den passenden Bereich von MSH Prime: Bau &amp; Sanierung oder Immobilien."><title>Bereich wählen | MSH Prime</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="icon" href="logo.png"><style>html,body{margin:0!important;padding:0!important;width:100%!important;max-width:none!important;overflow-x:hidden}body.msh-prime-standalone{min-width:0}</style></head><body class="msh-prime-standalone">
+<style>
+    :root{--navy:#07172c;--navy-2:#0d2745;--gold:#c49a52;--white:#fff;--muted:#cbd5e1;--line:rgba(255,255,255,.17)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;min-width:320px;background:var(--navy);color:var(--white);font-family:Manrope,Arial,sans-serif}
+    a{color:inherit}
+    .selection-page{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;background:radial-gradient(circle at 50% -10%,#17395d 0,transparent 38%),var(--navy)}
+    .topbar{position:relative;height:112px;display:flex;align-items:center;justify-content:space-between;gap:28px;width:min(1240px,calc(100% - 48px));margin:auto;border-bottom:1px solid rgba(196,154,82,.26)}
+    .topbar::after{content:"";position:absolute;left:0;bottom:-1px;width:210px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+    .brand{display:inline-flex;align-items:center;gap:18px;text-decoration:none;padding:10px 14px 10px 8px;border-radius:18px;transition:background .25s ease,transform .25s ease}
+    .brand:hover,.brand:focus-visible{background:rgba(255,255,255,.035);transform:translateY(-1px);outline:none}
+    .brand__logo{position:relative;display:grid;place-items:center;width:76px;height:76px;flex:0 0 76px}
+    .brand__logo::before{content:"";position:absolute;inset:4px;border-radius:18px;background:radial-gradient(circle at 50% 38%,rgba(232,199,137,.15),transparent 68%);border:1px solid rgba(196,154,82,.20);box-shadow:inset 0 0 28px rgba(196,154,82,.05)}
+    .brand img{position:relative;z-index:1;display:block;width:66px;height:66px;object-fit:contain;filter:drop-shadow(0 7px 12px rgba(0,0,0,.22))}
+    .brand__divider{width:1px;height:48px;background:linear-gradient(180deg,transparent,var(--gold),transparent);opacity:.8}
+    .brand span{display:grid;gap:5px;line-height:1}
+    .brand strong{font-size:1.28rem;letter-spacing:.13em;font-weight:800;text-shadow:0 2px 12px rgba(0,0,0,.18)}
+    .brand small{font-size:.67rem;letter-spacing:.095em;color:#d9e1eb;font-weight:500}
+    .contact-link{font-size:.88rem;font-weight:700;text-decoration:none;border:1px solid rgba(196,154,82,.42);border-radius:999px;padding:12px 18px;background:rgba(196,154,82,.06);transition:.2s ease}
+    .contact-link:hover,.contact-link:focus-visible{border-color:var(--gold);background:rgba(196,154,82,.12);color:#f6dca9;outline:none}
+    main{width:min(1240px,calc(100% - 48px));margin:auto;padding:54px 0 64px}
+    .intro{display:flex;align-items:center;justify-content:center;text-align:center;margin-bottom:30px}
+    .eyebrow{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 12px;color:#e8c789;font-size:.76rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+    .eyebrow::before,.eyebrow::after{content:"";width:34px;height:2px;background:var(--gold);display:block}
+    h1{max-width:760px;margin:0 auto;font-size:clamp(2.15rem,5vw,4.7rem);line-height:1.02;letter-spacing:-.045em}
+        .choices{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .choice{position:relative;isolation:isolate;min-height:430px;display:flex;align-items:end;overflow:hidden;border:1px solid var(--line);border-radius:24px;text-decoration:none;background:#122a47;box-shadow:0 24px 70px rgba(0,0,0,.22);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+    .choice::before{content:"";position:absolute;inset:0;z-index:-2;background-image:linear-gradient(180deg,rgba(5,16,31,.08) 12%,rgba(5,16,31,.32) 48%,rgba(5,16,31,.97) 100%),var(--image);background-size:cover;background-position:center;transition:transform .6s ease}
+    .choice::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,rgba(196,154,82,.18),transparent 38%);opacity:0;transition:opacity .28s ease}
+    .choice:hover,.choice:focus-visible{transform:translateY(-5px);border-color:rgba(232,199,137,.8);box-shadow:0 30px 80px rgba(0,0,0,.32);outline:none}
+    .choice:hover::before,.choice:focus-visible::before{transform:scale(1.035)}
+    .choice:hover::after,.choice:focus-visible::after{opacity:1}
+    .choice--renovation{--image:url('assets/hero-index-01.jpg')}
+    .choice--realestate{--image:url('assets/hero-index-02.png')}
+    .choice__content{width:100%;padding:34px}
+    .choice__number{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-bottom:18px;border:1px solid rgba(255,255,255,.35);border-radius:50%;color:#f0cf91;font-size:.76rem;font-weight:800}
+    .choice h2{margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.7rem);line-height:1.08;letter-spacing:-.03em}
+    .choice p{max-width:520px;margin:0;color:#d7dee8;font-size:.98rem;line-height:1.65}
+    .choice__action{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2);font-size:.9rem;font-weight:800}
+    .choice__arrow{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--navy);font-size:1.25rem;transition:transform .25s ease}
+    .choice:hover .choice__arrow,.choice:focus-visible .choice__arrow{transform:translateX(4px)}
+    footer{display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(1240px,calc(100% - 48px));margin:auto;padding:22px 0 28px;border-top:1px solid var(--line);color:#9fb0c4;font-size:.74rem}
+    footer nav{display:flex;gap:20px}
+    footer a{text-decoration:none}
+    footer a:hover,footer a:focus-visible{color:#f0cf91;outline:none}
+    @media(max-width:820px){
+      .topbar{height:112px;width:min(100% - 20px,1240px);gap:10px}
+      .brand{gap:18px;padding:10px 4px}
+      .brand__logo{width:76px;height:76px;flex-basis:76px}
+      .brand__logo::before{inset:4px;border-radius:18px}
+      .brand img{width:66px;height:66px}
+      .brand__divider{display:block;height:48px}
+      .brand span{display:grid;gap:5px}
+      .brand strong{font-size:1.28rem;letter-spacing:.13em}
+      .brand small{font-size:.67rem;letter-spacing:.095em}
+      .contact-link{padding:9px 11px;font-size:.72rem;white-space:nowrap;flex:0 0 auto}
+      main{width:min(100% - 32px,1240px);padding:38px 0 44px}.intro{display:block}.choices{grid-template-columns:1fr}.choice{min-height:390px}.choice__content{padding:28px}
+      footer{width:min(100% - 32px,1240px);align-items:flex-start;flex-direction:column-reverse;gap:12px}
+    }
+    @media(max-width:430px){
+      .topbar{width:min(100% - 14px,1240px);gap:6px}
+      .brand{gap:12px;padding-left:0;padding-right:0}
+      .contact-link{padding:8px 9px;font-size:.66rem}
+      h1{font-size:2.25rem}.choice{min-height:360px;border-radius:18px}.choice p{font-size:.92rem}.choice__content{padding:24px}
+    }
+    @media(max-width:350px){
+      .brand{gap:8px}
+      .brand__logo{width:66px;height:66px;flex-basis:66px}
+      .brand img{width:58px;height:58px}
+      .brand__divider{height:42px}
+      .brand strong{font-size:1.08rem;letter-spacing:.10em}
+      .brand small{font-size:.56rem;letter-spacing:.07em}
+      .contact-link{padding:7px 8px;font-size:.62rem}
+    }
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+
+  <div class="selection-page">
+    <header class="topbar">
+      <a class="brand" href="bau-sanierung.html" aria-label="MSH Prime – Bau &amp; Sanierung">
+        <span class="brand__logo"><img src="logo.png" alt="MSH Prime Bau &amp; Immobilien GmbH"/></span>
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span aria-hidden="true"><strong>MSH PRIME</strong><small>BAU &amp; IMMOBILIEN GMBH</small></span>
+      </a>
+      <a class="contact-link" href="kontakt.html">Kontakt</a>
+    </header>
+    <main>
+      <div class="intro">
+        <div><p class="eyebrow">MSH Prime Berlin</p><h1>Welcher Bereich interessiert Sie?</h1></div>
+      </div>
+      <div class="choices" aria-label="Unternehmensbereiche">
+        <a class="choice choice--renovation" href="bau-sanierung.html">
+          <div class="choice__content"><span class="choice__number">01</span><h2>Bau &amp; Sanierung</h2><p>Wohnungssanierung, handwerkliche Bauarbeiten, Renovierung und technisches Gebäudemanagement.</p><span class="choice__action"><span>Zum Bereich Bau &amp; Sanierung</span><span class="choice__arrow" aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="choice choice--realestate" href="immobilien.html">
+          <div class="choice__content"><span class="choice__number">02</span><h2>Immobilien</h2><p>Eigene Immobilien verwalten, geeignete Objekte anmieten, untervermieten und technisch betreuen.</p><span class="choice__action"><span>Zum Bereich Immobilien</span><span class="choice__arrow" aria-hidden="true">→</span></span></div>
+        </a>
+      </div>
+    </main>
+    <footer><span>© 2026 MSH Prime Bau &amp; Immobilien GmbH</span><nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav></footer>
+  </div>
+
+</body></html>
